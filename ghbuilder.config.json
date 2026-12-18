@@ -1,0 +1,11 @@
+{
+  "name": "DEMON SLAYER ULTIMATE LEGACY",
+  "packageName": "com.ghbuilder.demon_slayer_ultimate_legacy",
+  "webDir": "web",
+  "themeColor": "#2563eb",
+  "externalLinks": "in_app",
+  "outputFormat": "apk",
+  "buildVariant": "release",
+  "encryptAssets": false,
+  "generator": "ghbuilder"
+}
